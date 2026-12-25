@@ -83,6 +83,15 @@ Selected open source
       <p><sub>Pure Dart · Async coordination · Testing</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/hachem-djefafla/archlens-">archlens</a></h3>
+      <strong>Run only the tests your branch affects.</strong>
+      <p>A CLI that builds the import graph of a Flutter app, selects the tests a change can affect, and writes a pull request summary. It falls back to the full suite when build or test configuration changes.</p>
+      <a href="https://pub.dev/packages/archlens"><img alt="archlens pub version" src="https://img.shields.io/pub/v/archlens?style=flat-square&amp;label=pub.dev&amp;logo=dart&amp;logoColor=white&amp;color=1F6FEB" /></a>
+      <p><sub>Dart CLI · Flutter · Static analysis · CI test selection</sub></p>
+    </td>
+  </tr>
 </table>
 
 GitHub activity

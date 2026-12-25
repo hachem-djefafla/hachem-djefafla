@@ -1,7 +1,7 @@
 <!-- GitHub Profile README · Hachem Djefafla -->
 
 <div align="center">
-  <img width="100%" alt="Hachem Djefafla — Mobile Lead Engineer" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,55:13233D,100:1F6FEB&amp;height=185&amp;section=header&amp;text=Hachem%20Djefafla&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Mobile%20Engineering%20%E2%80%A2%20Fintech%20%E2%80%A2%20Reliable%20Systems&amp;descSize=16&amp;descAlignY=64" />
+  <img width="100%" alt="Hachem Djefafla — Senior Mobile Engineer" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,55:13233D,100:1F6FEB&amp;height=185&amp;section=header&amp;text=Hachem%20Djefafla&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Mobile%20Engineering%20%E2%80%A2%20Fintech%20%E2%80%A2%20Reliable%20Systems&amp;descSize=16&amp;descAlignY=64" />
 
   <p><strong>Senior Mobile Engineer</strong> · Flutter &amp; native mobile · Security-minded engineering · Open source</p>
 
@@ -9,10 +9,13 @@
   <a href="https://pub.dev/packages/operation_recovery"><img alt="Dart packages" src="https://img.shields.io/badge/pub.dev-Dart%20packages-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" /></a>
   <img alt="Open source" src="https://img.shields.io/badge/Open%20source-Dart%20libraries-1F6FEB?style=flat-square&amp;logo=dart&amp;logoColor=white" />
 </div>
-I build reliable, secure mobile applications with Flutter and native Android/iOS technologies. My work sits at the intersection of fintech, mobile architecture, platform integration, and operational reliability, and system design.
 
-Beyond applications, I build pure Dart libraries that turn difficult engineering problems—uncertain transactions, permission lifecycles, and asynchronous coordination—into predictable, testable components.
-Engineering toolkit
+I build reliable, secure mobile applications with Flutter and native Android/iOS technologies. My work sits at the intersection of fintech, mobile architecture, platform integration, operational reliability, and system design.
+
+Beyond applications, I build pure Dart libraries that turn difficult engineering problems—uncertain transactions, permission lifecycles, and asynchronous coordination—into predictable, testable components. I also build developer tooling, such as archlens, which keeps Flutter CI fast by running only the tests a change affects.
+
+## Engineering toolkit
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -48,8 +51,8 @@ Engineering toolkit
   </tr>
 </table>
 
-Selected open source
-Selected open source
+## Selected open source
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -94,7 +97,8 @@ Selected open source
   </tr>
 </table>
 
-GitHub activity
+## GitHub activity
+
 <div align="center">
   <img height="155" alt="GitHub activity stats" src="https://github-readme-stats.vercel.app/api?username=hachem-djefafla&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;rank_icon=github" />
   <img height="155" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hachem-djefafla&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" />
